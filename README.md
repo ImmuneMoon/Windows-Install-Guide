@@ -70,6 +70,8 @@ This is Microsoft's own tool. It downloads Windows and makes the flash drive for
 9. Pick your flash drive and click **Next**. Check the size, since this is the drive that gets erased.
 10. Wait while it downloads Windows and builds the drive. This can take a while, and you can keep using the PC.
 11. When it says **Your USB flash drive is ready**, click **Finish**.
+12. **Eject the flash drive.** In File Explorer, right-click the drive and choose **Eject**. Wait for **Safe To Remove Hardware** before you unplug it. If the drive isn't in File Explorer, use the **Safely Remove Hardware and Eject Media** icon in the taskbar's notification area instead.
+    - **"Problem Ejecting USB Mass Storage Device":** a program or window still has a file open on it. Close it, and eject again.
 
 Your drive is ready, so go to **Getting Into Your BIOS**.
 
@@ -106,6 +108,8 @@ Microsoft's ISO download links only last 24 hours, so finish the download the sa
    * **Remove requirement for 4GB+ RAM, Secure Boot and TPM 2.0** lets Windows 11 install on PCs that don't qualify. Read **If Your PC Doesn't Qualify** first.
 9. Click **OK** on the warning that everything on the drive will be destroyed.
 10. Wait until the bar at the bottom says **READY**, then click **CLOSE**.
+11. **Eject the flash drive.** In File Explorer, right-click the drive and choose **Eject**. Wait for **Safe To Remove Hardware** before you unplug it. If the drive isn't in File Explorer, use the **Safely Remove Hardware and Eject Media** icon in the taskbar's notification area instead.
+    - **"Problem Ejecting USB Mass Storage Device":** a program or window still has a file open on it. Close it, and eject again.
 
 If your PC won't boot the drive because of Secure Boot, check the Secure Boot settings in your BIOS. Newer versions of Rufus normally don't need it turned off, but some PCs need an option like **3rd party UEFI CA** turned on.
 
